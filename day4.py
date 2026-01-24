@@ -94,5 +94,5 @@ def check_dir(grid,r,c,):
 
 
 if __name__=="__main__":
-    invalid_id_sum=solve()   
-    print(invalid_id_sum)
+    ans=solve()   
+    print(ans)
