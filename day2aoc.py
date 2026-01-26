@@ -16,9 +16,9 @@ def solve():
                     id=str(value)
                     length= len(id)
                     
-                    if length%2==0:
-                        if id[0:length//2]==id[length//2:]:
-                            answer+=int(id)
+                    #if length%2==0:
+                    if id[0:length//2]==id[length//2:]:
+                        answer+=int(id)
                             
 
     return answer
