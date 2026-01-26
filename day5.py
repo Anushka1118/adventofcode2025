@@ -54,7 +54,7 @@ def solve():
 
 
 
-def b_search(merged_list,id): #binary search to search for range
+def b_search(merged_list,id): #binary search to search for id in range
     
     low = 0
     high = len(merged_list) - 1
