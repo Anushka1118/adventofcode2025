@@ -96,3 +96,4 @@ def check_dir(grid,r,c,):
 if __name__=="__main__":
     ans=solve()   
     print(ans)
+
